@@ -1,4 +1,4 @@
-import StudenDashboard from './StudentDashboard'
+import StudenDashboard from './StudentDashboardStudentDashboard'
 const App = () => {
   return (
     <div>
